@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 640" role="img" aria-label="Illustrated mascot of a boy in a black DREAM t-shirt and camo cargo pants">
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8b48c"/>
+      <stop offset="1" stop-color="#cf9468"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2c31"/>
+      <stop offset="1" stop-color="#141519"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#232428"/>
+      <stop offset="1" stop-color="#0d0e10"/>
+    </linearGradient>
+    <linearGradient id="pants" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5f6749"/>
+      <stop offset="1" stop-color="#41482f"/>
+    </linearGradient>
+    <linearGradient id="shoe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c2d31"/>
+      <stop offset="1" stop-color="#16171a"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="210" cy="612" rx="118" ry="14" fill="#02141b" opacity="0.35"/>
+
+  <!-- legs -->
+  <g>
+    <path d="M122 432 L298 432 L306 572 Q262 588 240 570 L232 474 L186 474 L178 574 Q150 590 114 572 Z" fill="url(#pants)"/>
+    <g fill="#39402a" opacity="0.8">
+      <ellipse cx="160" cy="470" rx="18" ry="10" transform="rotate(-14 160 470)"/>
+      <ellipse cx="248" cy="510" rx="20" ry="11" transform="rotate(12 248 510)"/>
+      <ellipse cx="146" cy="530" rx="15" ry="9" transform="rotate(-8 146 530)"/>
+      <ellipse cx="270" cy="552" rx="16" ry="8" transform="rotate(18 270 552)"/>
+      <ellipse cx="200" cy="452" rx="14" ry="7" transform="rotate(6 200 452)"/>
+    </g>
+    <g fill="#6b7352" opacity="0.7">
+      <ellipse cx="180" cy="500" rx="16" ry="8" transform="rotate(-18 180 500)"/>
+      <ellipse cx="232" cy="540" rx="14" ry="7" transform="rotate(8 232 540)"/>
+      <ellipse cx="138" cy="556" rx="12" ry="6" transform="rotate(-6 138 556)"/>
+    </g>
+    <!-- pocket seams -->
+    <path d="M130 446 L154 446 M270 446 L292 446" stroke="#2f3423" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <!-- shoes -->
+    <path d="M116 566 L180 566 Q186 594 148 598 L112 598 Q104 580 116 566 Z" fill="url(#shoe)"/>
+    <path d="M242 566 L304 566 Q316 580 308 598 L270 598 Q232 594 242 566 Z" fill="url(#shoe)"/>
+    <path d="M112 592 L184 592 M242 592 L308 592" stroke="#5b5c60" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- torso -->
+  <path d="M128 318 Q210 296 292 318 L310 442 Q210 466 110 442 Z" fill="url(#shirt)"/>
+  <!-- sleeves + arms -->
+  <path d="M132 318 L112 372 Q118 392 138 396 L158 348 Z" fill="#1a1b1e"/>
+  <path d="M288 318 L308 372 Q302 392 282 396 L262 348 Z" fill="#1a1b1e"/>
+  <path d="M120 374 Q116 414 126 442 L150 440 L146 372 Z" fill="url(#skin)"/>
+  <path d="M300 374 Q304 414 294 442 L270 440 L274 372 Z" fill="url(#skin)"/>
+  <!-- collar -->
+  <path d="M170 310 Q210 330 250 310" stroke="#3a3b40" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- DREAM tee -->
+  <text x="210" y="384" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="3.5" fill="#f3efd9">DREAM</text>
+  <path d="M186 396 Q210 408 234 396" stroke="#f3efd9" stroke-width="2.4" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <path d="M196 402 Q210 410 224 402" stroke="#f3efd9" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- neck -->
+  <rect x="188" y="268" width="44" height="56" rx="16" fill="#cf9468"/>
+
+  <!-- head -->
+  <circle cx="118" cy="212" r="16" fill="url(#skin)"/>
+  <circle cx="302" cy="212" r="16" fill="url(#skin)"/>
+  <path d="M116 200 Q116 122 210 116 Q304 122 304 200 L304 224 Q304 292 210 296 Q116 292 116 224 Z" fill="url(#skin)"/>
+
+  <!-- hair -->
+  <g fill="url(#hair)">
+    <circle cx="146" cy="128" r="42"/>
+    <circle cx="196" cy="106" r="46"/>
+    <circle cx="252" cy="110" r="44"/>
+    <circle cx="292" cy="142" r="36"/>
+    <circle cx="118" cy="164" r="30"/>
+    <circle cx="306" cy="172" r="28"/>
+    <circle cx="170" cy="150" r="30"/>
+    <circle cx="238" cy="148" r="32"/>
+  </g>
+  <g fill="#33343a">
+    <circle cx="160" cy="118" r="12"/>
+    <circle cx="214" cy="98" r="14"/>
+    <circle cx="268" cy="120" r="12"/>
+  </g>
+
+  <!-- brows -->
+  <path d="M156 190 Q176 180 196 190" stroke="#1b1c20" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M224 190 Q244 180 264 190" stroke="#1b1c20" stroke-width="7" fill="none" stroke-linecap="round"/>
+
+  <!-- eyes -->
+  <g>
+    <ellipse cx="176" cy="216" rx="22" ry="24" fill="#ffffff"/>
+    <ellipse cx="244" cy="216" rx="22" ry="24" fill="#ffffff"/>
+    <circle cx="179" cy="219" r="12.5" fill="#3a2417"/>
+    <circle cx="247" cy="219" r="12.5" fill="#3a2417"/>
+    <circle cx="183" cy="214" r="4.5" fill="#ffffff"/>
+    <circle cx="251" cy="214" r="4.5" fill="#ffffff"/>
+    <circle cx="176" cy="225" r="2" fill="#ffffff" opacity="0.7"/>
+    <circle cx="244" cy="225" r="2" fill="#ffffff" opacity="0.7"/>
+  </g>
+
+  <!-- nose -->
+  <path d="M210 228 Q204 244 210 248 Q214 250 218 246" stroke="#b57b52" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- smile -->
+  <path d="M182 262 Q210 284 238 262" stroke="#5d3a2b" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M192 266 Q210 276 228 266" stroke="#a45c48" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- cheeks -->
+  <ellipse cx="150" cy="248" rx="12" ry="7" fill="#d98d6f" opacity="0.45"/>
+  <ellipse cx="270" cy="248" rx="12" ry="7" fill="#d98d6f" opacity="0.45"/>
+</svg>
